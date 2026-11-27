@@ -7,7 +7,7 @@
  *
  * ⚠ Wipes ALL users (including an admin created with admin:create), products,
  * orders and tickets first. Refuses to run in production.
- * All demo users get the password from SEED_USER_PASSWORD (.env).
+ * All demo users get the password from ADMIN_PASSWORD (.env).
  */
 if (process.argv.includes('--test')) process.env.NODE_ENV = 'test';
 
@@ -26,10 +26,10 @@ const simulatedGatewayRef = () => `SIMREF-${crypto.randomBytes(6).toString('hex'
 
 async function seedDatabase({ log = console.log, password } = {}) {
   const config = require('../src/config/env'); // loads .env into process.env
-  password = password ?? process.env.SEED_USER_PASSWORD;
+  password = password ?? process.env.ADMIN_PASSWORD;
   if (config.isProduction) throw new Error('Refusing to seed mock data in production.');
   if (!password || password.length < 8) {
-    throw new Error('SEED_USER_PASSWORD must be set in .env (at least 8 characters).');
+    throw new Error('ADMIN_PASSWORD must be set in .env (at least 8 characters).');
   }
 
   const { withTransaction } = require('../src/db/transaction');
@@ -176,7 +176,7 @@ async function seedDatabase({ log = console.log, password } = {}) {
   });
 
   log(`  ✔ Seeded ${summary.users} users, ${summary.orders} orders, ${summary.tickets} tickets, ${summary.messages} messages.`);
-  log('\n  Demo logins (password = SEED_USER_PASSWORD from .env):');
+  log('\n  Demo logins (password = ADMIN_PASSWORD from .env):');
   for (const u of users) log(`    ${u.role.padEnd(8)} ${u.email}`);
   log('\n  Scenario orders:');
   for (const o of orders) log(`    ${o.orderNumber}  ${o.customer.padEnd(6)}  ${o.scenario}`);

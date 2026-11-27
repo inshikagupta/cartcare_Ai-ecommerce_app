@@ -9,11 +9,13 @@ const policyRoutes = require('./policy.routes');
 const productRoutes = require('./product.routes');
 const notificationRoutes = require('./notification.routes');
 const adminRoutes = require('./admin.routes');
+const docsRoutes = require('../docs/docs.routes');
 
 // Root API router mounted at /api. Each module adds its own router here.
 const router = Router();
 
 router.get('/health', getHealth);
+router.use('/docs', docsRoutes);
 router.use('/auth', authRoutes);
 router.use('/orders', orderRoutes);
 router.use('/tickets', ticketRoutes);
