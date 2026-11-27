@@ -1,0 +1,45 @@
+{
+  "name": "ecom-support-backend",
+  "version": "1.0.0",
+  "description": "AI-powered e-commerce customer support API (Express modular monolith)",
+  "main": "src/server.js",
+  "private": true,
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "jest --runInBand",
+    "db:migrate": "node scripts/migrate.js",
+    "db:migrate:test": "node scripts/migrate.js --test",
+    "db:reset": "node scripts/reset-db.js",
+    "db:reset:test": "node scripts/reset-db.js --test",
+    "rag:ingest": "node scripts/ingest-policies.js",
+    "db:seed:demo": "node scripts/seed.js",
+    "db:reset:demo": "node scripts/reset-db.js --demo",
+    "admin:create": "node scripts/create-admin.js",
+    "products:import": "node scripts/import-products.js"
+  },
+  "dependencies": {
+    "@google/genai": "^3.6.1",
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "pg": "^8.23.1",
+    "pino": "^10.4.0",
+    "pino-http": "^11.0.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "jest": "^30.5.2",
+    "pino-pretty": "^13.2.0",
+    "supertest": "^7.3.2"
+  }
+}

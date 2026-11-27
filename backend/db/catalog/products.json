@@ -1,0 +1,14 @@
+[
+  { "sku": "APP-KUR-001", "name": "Cotton Kurta – Indigo", "category": "apparel", "price": 1499, "stock": 40, "description": "Breathable cotton kurta, regular fit." },
+  { "sku": "APP-JKT-001", "name": "Denim Jacket – Washed Blue", "category": "apparel", "price": 2999, "stock": 25, "description": "Classic washed denim jacket." },
+  { "sku": "APP-SHO-001", "name": "StrideMax Running Shoes", "category": "apparel", "price": 4599, "stock": 30, "description": "Lightweight running shoes with cushioned sole." },
+  { "sku": "ELE-PHN-001", "name": "Nova 5G Smartphone (128 GB)", "category": "electronics", "price": 24999, "stock": 15, "description": "6.5-inch display, 5G, 128 GB storage." },
+  { "sku": "ELE-SPK-001", "name": "BoomBox Mini Bluetooth Speaker", "category": "electronics", "price": 3499, "stock": 30, "description": "Portable speaker with 12-hour battery." },
+  { "sku": "ELE-EAR-001", "name": "AirTune Wireless Earbuds", "category": "electronics", "price": 2499, "stock": 50, "description": "Bluetooth 5.3 earbuds with charging case." },
+  { "sku": "HOM-AFR-001", "name": "AirCrisp Digital Air Fryer 4.5L", "category": "home", "price": 6499, "stock": 15, "description": "Digital air fryer with 8 presets." },
+  { "sku": "HOM-DIN-001", "name": "Ceramic Dinner Set (18 pcs)", "category": "home", "price": 2799, "stock": 20, "description": "Microwave-safe ceramic dinner set." },
+  { "sku": "BOK-ATH-001", "name": "Atomic Habits (Hardcover)", "category": "books", "price": 799, "stock": 60, "description": "Bestselling book on building good habits." },
+  { "sku": "BOK-PRG-001", "name": "The Pragmatic Programmer", "category": "books", "price": 499, "stock": 40, "description": "Classic software engineering book." },
+  { "sku": "BEA-SER-001", "name": "Vitamin C Face Serum 30ml", "category": "beauty", "price": 899, "stock": 60, "description": "Brightening serum for daily use." },
+  { "sku": "GRO-DRY-001", "name": "Organic Dry Fruits Combo (1 kg)", "category": "groceries", "price": 1250, "stock": 35, "description": "Almonds, cashews and raisins." }
+]
